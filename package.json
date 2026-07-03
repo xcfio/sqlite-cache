@@ -41,6 +41,6 @@
         "node-sqlite-map": "^0.0.1"
     },
     "devDependencies": {
-        "@types/node": "^25.6.0"
+        "@types/node": "^26.1.0"
     }
 }
